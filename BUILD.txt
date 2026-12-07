@@ -5,3 +5,5 @@ Needs Node.js + Android Studio.
 4. npx cap open android
 5. In Android Studio: Build > Build Bundle(s)/APK(s) > Build APK(s)
 Quick test without building: open www/index.html in a browser.
+
+v1.1.0
