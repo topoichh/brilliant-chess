@@ -1,4 +1,8 @@
 <div align="center">
+Please consider also donating to us!
+[Donate with crypto](https://xodono.com/topoichh)
+
+---
 
 # Brilliant!! Chess
 
