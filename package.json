@@ -1,4 +1,17 @@
-{"name":"chess","version":"1.0.0","private":true,
-"scripts":{"setup":"cap add android && cap sync android && capacitor-assets generate --android && cap open android"},
-"dependencies":{"@capacitor/android":"^6.0.0","@capacitor/cli":"^6.0.0","@capacitor/core":"^6.0.0"},
-"devDependencies":{"@capacitor/assets":"^3.0.5"}}
+{
+ "name": "chess",
+ "version": "0.2.0",
+ "private": true,
+ "scripts": {
+  "setup": "cap add android && node set-version.js && cap sync android && capacitor-assets generate --android && cap open android",
+  "version": "node set-version.js && cap sync android"
+ },
+ "dependencies": {
+  "@capacitor/android": "^6.0.0",
+  "@capacitor/cli": "^6.0.0",
+  "@capacitor/core": "^6.0.0"
+ },
+ "devDependencies": {
+  "@capacitor/assets": "^3.0.5"
+ }
+}
