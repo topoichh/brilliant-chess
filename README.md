@@ -1,6 +1,6 @@
 <div align="center">
-Please consider also donating to us!
-[Donate with crypto](https://xodono.com/topoichh)
+# Please Consider donating to me!
+(Donate with Crypto❤️)[https://xodono.com/topoichh]
 
 ---
 
