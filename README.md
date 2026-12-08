@@ -1,6 +1,6 @@
 <div align="center">
-# Please consider donating to me!
-<a href="https://xodono.com/topoichh">Donate with Crypto❤️ (minimum is 9$ i believe) </a>
+<h2>Please consider donating to me!</h2>
+<a href="https://xodono.com/topoichh">Donate with Crypto❤️</a> (minimum is 9$ i believe)
 
 ---
 
