@@ -1,54 +1,53 @@
-#
-#name: build chess
 
-# on:
-#  workflow_dispatch:
-#  push:
-   # branches: [main]
+name: build chess
 
-#jobs:
-#  build:
- #   runs-on: ubuntu-latest
+on:
+  workflow_dispatch:
+  push:
+   branches: [main]
 
-  #  steps:
-  #    - name: Checkout
-     #   uses: actions/checkout@v4
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
-    #  - name: Setup Node
-       # uses: actions/setup-node@v4
-    #    with:
-         # node-version: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
 
-    #  - name: Setup Java
-      #  uses: actions/setup-java@v4
-      #  with:
-         # distribution: temurin
-         # java-version: 17
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
 
-     # - name: Setup Android SDK
-       # uses: android-actions/setup-android@v4
-       # with:
-        #  accept-android-sdk-licenses: true
-        #  log-accepted-android-sdk-licenses: false
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
 
-   #   - name: Install dependencies
-    #    run: npm install
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          accept-android-sdk-licenses: true
+          log-accepted-android-sdk-licenses: false
+
+      - name: Install dependencies
+        run: npm install
       
+      - name: Generate Android project
+        run: npx cap add android
 
- #    - name: Generate Android project
- #       run: npx cap add android
-#
-     # - name: Sync Capacitor
-    #    run: npx cap sync android
+      - name: Sync Capacitor
+        run: npx cap sync android
 
-   #   - name: Build APK
-     #   run: |
-     #     cd android
-     #     chmod +x gradlew
-      #    ./gradlew assembleDebug
+      - name: Build APK
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
 
-     # - name: Upload APK
-      #  uses: actions/upload-artifact@v4
-     #   with:
-      #    name: Brilliant Chess
-       #   path: android/app/build/outputs/apk/debug/app-debug.apk
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Brilliant Chess
+          path: android/app/build/outputs/apk/debug/app-debug.apk
