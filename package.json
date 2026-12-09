@@ -1,17 +1,14 @@
 {
  "name": "chess",
- "version": "0.2.0",
+ "version": "0.2.1",
  "private": true,
  "scripts": {
-  "setup": "cap add android && node set-version.js && cap sync android && capacitor-assets generate --android && cap open android",
+  "setup": "node setup.js",
   "version": "node set-version.js && cap sync android"
  },
  "dependencies": {
   "@capacitor/android": "^6.0.0",
   "@capacitor/cli": "^6.0.0",
   "@capacitor/core": "^6.0.0"
- },
- "devDependencies": {
-  "@capacitor/assets": "^3.0.5"
  }
 }
