@@ -1,6 +1,7 @@
 <div align="center">
 <h2>Please consider donating to me!</h2>
-<a href="https://xodono.com/topoichh">Donate with Crypto❤️</a> (minimum is 9$ i believe)
+<p align=center> <a href="https://xodono.com/topoichh"><img alt="Donate with Crypto (usdt trc20 only)" src="https://img.shields.io/badge/donate-usdt%20trc20-yellow?style=for-the-badge&logo=tether&logoColor=white&logoSize=auto&labelColor=gray&color=critical&cacheSeconds=3600&link=https%3A%2F%2Fxodono.com%2Ftopoichh"</a> </p>
+<a href="https://xodono.com/topoichh">Donate with USDT TRC20❤️</a>
 
 ---
 
