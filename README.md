@@ -49,6 +49,8 @@
 
 | Platform | File | Notes |
 |---|---|---|
-| Android | `.apk` | Tested, minimum: Android 6.0  |
+| Android | `.apk` | Tested, minimum: Android 5.1 |
+|✅ iOS | `.ipa` | Tested, minimum: iOS 13.0 |
+
 
 All rights reserved, 2026
